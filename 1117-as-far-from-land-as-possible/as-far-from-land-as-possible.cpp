@@ -21,7 +21,7 @@ public:
                 }
             }
         }
-    
+        if(q.empty() || q.size() == n * m) return -1;
             int ans = -1;
 
         while(!q.empty()) {
