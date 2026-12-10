@@ -6,9 +6,9 @@ public:
             return target == 0;
         }
 
-        int plus = solve(i + 1, nums, target + nums[i]);
+        int plus = solve(i + 1, nums, target - nums[i]);
 
-        int minus = solve(i + 1, nums, target - nums[i]);
+        int minus = solve(i + 1, nums, target + nums[i]);
 
         return plus + minus;
     }
